@@ -161,7 +161,7 @@ export const dict: Record<Lang, Dict> = {
     },
     privacy: {
       title: "Gizlilik Politikası",
-      updated: "Son güncelleme: Nisan 2026",
+      updated: "Son güncelleme: Ağustos 2026",
       intro:
         "Bu gizlilik politikası, Antalya Cebinde uygulamasının kullanıcı verilerini nasıl topladığını, kullandığını ve koruduğunu açıklamaktadır.",
       sections: [
@@ -170,7 +170,13 @@ export const dict: Record<Lang, Dict> = {
           items: [
             "Hesap bilgileri: Google ile giriş yapıldığında ad, e-posta adresi ve profil fotoğrafı alınır.",
             "Kullanıcı içeriği: Yorumlar, puanlamalar, gezim planı ve kaydedilen mekanlar.",
-            "Cihaz bilgileri: Reklam gösterimi için anonim cihaz tanımlayıcısı (Google AdMob).",
+            "Konum: Yakındaki mekanları sıralamak için cihazda kullanılır; sunucuya gönderilmez ve saklanmaz.",
+            "Check-in bilgileri: Seçilen mekan, ad, profil fotoğrafı ve not. Uygulamadaki herkese açıktır ve 3 saat sonra kendiliğinden kalkar. Kesin konum hiçbir zaman paylaşılmaz.",
+            "Sosyal medya bağlantıları: Kullanıcının kendi girdiği Instagram, X veya Facebook kullanıcı adı. Herkese açıktır, istenildiğinde kaldırılabilir.",
+            "Mesajlar: Kullanıcılar arasındaki yazışmaların içeriği ve zamanı. Yalnızca yazışmanın tarafları görebilir.",
+            "Şikayet ve engelleme kayıtları.",
+            "Abonelik bilgileri: Google Play satın alma jetonu ve abonelik durumu.",
+            "Cihaz bilgileri: Reklam gösterimi için anonim cihaz tanımlayıcısı (Google AdMob). Premium üyelere reklam gösterilmez.",
           ],
         },
         {
@@ -288,7 +294,7 @@ export const dict: Record<Lang, Dict> = {
     },
     privacy: {
       title: "Privacy Policy",
-      updated: "Last updated: April 2026",
+      updated: "Last updated: August 2026",
       intro:
         "This privacy policy explains how the Antalya in Your Pocket app collects, uses and protects user data.",
       sections: [
@@ -297,7 +303,13 @@ export const dict: Record<Lang, Dict> = {
           items: [
             "Account information: when you sign in with Google we receive your name, email address and profile photo.",
             "User content: reviews, ratings, your trip plan and saved places.",
-            "Device information: an anonymous device identifier for advertising (Google AdMob).",
+            "Location: used on your device to sort nearby venues; it is never sent to our servers or stored.",
+            "Check-in data: the venue you pick, your name, profile photo and note. Public to everyone in the app and removed automatically after 3 hours. Your exact location is never shared.",
+            "Social links: the Instagram, X or Facebook username you enter yourself. Public and removable at any time.",
+            "Messages: the content and time of conversations between users. Visible only to the two participants.",
+            "Reports and blocks.",
+            "Subscription data: Google Play purchase token and subscription status.",
+            "Device information: an anonymous device identifier for advertising (Google AdMob). No ads are shown to premium members.",
           ],
         },
         {
@@ -415,7 +427,7 @@ export const dict: Record<Lang, Dict> = {
     },
     privacy: {
       title: "Политика конфиденциальности",
-      updated: "Последнее обновление: апрель 2026",
+      updated: "Последнее обновление: август 2026",
       intro:
         "Эта политика конфиденциальности объясняет, как приложение «Анталья в кармане» собирает, использует и защищает данные пользователей.",
       sections: [
@@ -424,7 +436,13 @@ export const dict: Record<Lang, Dict> = {
           items: [
             "Данные аккаунта: при входе через Google мы получаем имя, адрес электронной почты и фото профиля.",
             "Пользовательский контент: отзывы, оценки, план поездки и сохранённые места.",
-            "Данные устройства: анонимный идентификатор устройства для показа рекламы (Google AdMob).",
+            "Местоположение: используется на устройстве для сортировки ближайших мест; не передаётся на сервер и не хранится.",
+            "Данные отметок: выбранное место, имя, фото профиля и заметка. Видны всем в приложении и исчезают через 3 часа. Точное местоположение никогда не передаётся.",
+            "Ссылки на соцсети: имя пользователя Instagram, X или Facebook, указанное самим пользователем. Общедоступно, можно удалить в любой момент.",
+            "Сообщения: содержание и время переписки между пользователями. Видны только участникам.",
+            "Жалобы и блокировки.",
+            "Данные подписки: токен покупки Google Play и статус подписки.",
+            "Данные устройства: анонимный идентификатор устройства для показа рекламы (Google AdMob). Премиум-подписчикам реклама не показывается.",
           ],
         },
         {
