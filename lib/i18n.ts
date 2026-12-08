@@ -183,7 +183,7 @@ export const dict: Record<Lang, Dict> = {
           heading: "Verilerin Kullanımı",
           items: [
             "Uygulama özelliklerini sunmak (gezim planı, yorumlar, favoriler)",
-            "Kişiselleştirilmiş olmayan reklamlar göstermek (Google AdMob)",
+            "Reklam göstermek (Google AdMob). İzin verirsen reklamlar ilgi alanlarına göre seçilir; vermezsen kişiselleştirilmemiş reklam gösterilir. Bu tercihi Avrupa'da uygulamanın Ayarlar bölümünden, iPhone'da cihazın Ayarlar > Gizlilik > İzlenme bölümünden istediğin zaman değiştirebilirsin.",
             "Uygulama deneyimini iyileştirmek",
           ],
         },
@@ -316,7 +316,7 @@ export const dict: Record<Lang, Dict> = {
           heading: "How We Use Data",
           items: [
             "To provide app features (trip plan, reviews, favourites)",
-            "To show non-personalised advertising (Google AdMob)",
+            "To show advertising (Google AdMob). If you allow it, ads are chosen based on your interests; if not, you see non-personalised ads. You can change this at any time: in Europe from the app's Settings, on iPhone from Settings > Privacy > Tracking.",
             "To improve the app experience",
           ],
         },
@@ -449,7 +449,7 @@ export const dict: Record<Lang, Dict> = {
           heading: "Использование данных",
           items: [
             "Предоставление функций приложения (план поездки, отзывы, избранное)",
-            "Показ неперсонализированной рекламы (Google AdMob)",
+            "Показ рекламы (Google AdMob). Если вы разрешите, реклама подбирается по вашим интересам; если нет, показывается неперсонализированная реклама. Выбор можно изменить в любой момент: в Европе в настройках приложения, на iPhone в Настройки > Конфиденциальность > Отслеживание.",
             "Улучшение работы приложения",
           ],
         },
