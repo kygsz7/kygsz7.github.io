@@ -175,8 +175,7 @@ export const dict: Record<Lang, Dict> = {
             "Sosyal medya bağlantıları: Kullanıcının kendi girdiği Instagram, X veya Facebook kullanıcı adı. Herkese açıktır, istenildiğinde kaldırılabilir.",
             "Mesajlar: Kullanıcılar arasındaki yazışmaların içeriği ve zamanı. Yalnızca yazışmanın tarafları görebilir.",
             "Şikayet ve engelleme kayıtları.",
-            "Abonelik bilgileri: Google Play satın alma jetonu ve abonelik durumu.",
-            "Cihaz bilgileri: Reklam gösterimi için anonim cihaz tanımlayıcısı (Google AdMob). Premium üyelere reklam gösterilmez.",
+            "Cihaz bilgileri: Reklam gösterimi için anonim cihaz tanımlayıcısı (Google AdMob).",
           ],
         },
         {
@@ -308,8 +307,7 @@ export const dict: Record<Lang, Dict> = {
             "Social links: the Instagram, X or Facebook username you enter yourself. Public and removable at any time.",
             "Messages: the content and time of conversations between users. Visible only to the two participants.",
             "Reports and blocks.",
-            "Subscription data: Google Play purchase token and subscription status.",
-            "Device information: an anonymous device identifier for advertising (Google AdMob). No ads are shown to premium members.",
+            "Device information: an anonymous device identifier for advertising (Google AdMob).",
           ],
         },
         {
@@ -441,8 +439,7 @@ export const dict: Record<Lang, Dict> = {
             "Ссылки на соцсети: имя пользователя Instagram, X или Facebook, указанное самим пользователем. Общедоступно, можно удалить в любой момент.",
             "Сообщения: содержание и время переписки между пользователями. Видны только участникам.",
             "Жалобы и блокировки.",
-            "Данные подписки: токен покупки Google Play и статус подписки.",
-            "Данные устройства: анонимный идентификатор устройства для показа рекламы (Google AdMob). Премиум-подписчикам реклама не показывается.",
+            "Данные устройства: анонимный идентификатор устройства для показа рекламы (Google AdMob).",
           ],
         },
         {
